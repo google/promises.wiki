@@ -1,0 +1,1 @@
+Promises is a modern framework that provides a synchronization construct for Objective-C and Swift to facilitate writing asynchronous code.
